@@ -1,106 +1,82 @@
-📊 HR Analytics Dashboard – Power BI
-🧠 Project Overview
+# 📊 HR Analytics Dashboard – Power BI
 
-People don’t leave companies. They leave patterns.
-This project is an advanced HR Analytics Dashboard built using Power BI, focused on understanding employee attrition and the factors quietly pushing people out the door.
+## 🧠 Project Overview
+People don’t leave companies. They leave patterns.  
+This project is an advanced HR Analytics dashboard built using Power BI to analyze employee attrition and uncover the factors influencing workforce turnover.
 
-The dashboard turns raw HR data into clear, actionable insights for decision-makers — because retention isn’t guesswork, it’s analysis.
+The dashboard transforms raw HR data into clear, actionable insights to support data-driven decision-making and improve employee retention strategies.
 
-🎯 Objectives
+---
 
-Analyze employee attrition trends
+## 🎯 Objectives
+- Analyze employee attrition trends  
+- Identify key factors driving employee turnover  
+- Enable data-driven workforce planning  
+- Support retention strategies using visual insights  
 
-Identify key factors influencing employee turnover
+---
 
-Support HR teams in data-driven workforce planning
+## 🔍 Key Insights Covered
+Attrition analysis based on:
+- 🎓 Education Level  
+- 🎂 Age Group  
+- 💰 Salary Slabs  
+- 🧑‍💼 Job Role  
+- 🚻 Gender  
+- ⏳ Years at Company (Tenure)  
 
-Improve retention strategies using visual insights
+Each dimension is visually analyzed to highlight where attrition is highest and why.
 
-🔍 Key Insights Covered
+---
 
-The dashboard deeply analyzes attrition based on:
+## 📌 KPIs Tracked
+- Total Employees  
+- Attrition Count  
+- Attrition Rate (%)  
+- Active Employees  
+- Average Age  
+- Average Salary  
 
-🎓 Education Level
+---
 
-🎂 Age Group
+## 🤖 Advanced Features
+- Interactive filters and slicers  
+- AI-powered visuals for pattern detection  
+- Drill-down analysis for deeper insights  
+- Clean, professional, storytelling-focused layout  
 
-💰 Salary Slabs
+---
 
-🧑‍💼 Job Role
+## 🛠️ Tools & Technologies
+- Power BI  
+- DAX (Calculated Measures & KPIs)  
+- Data Cleaning & Transformation  
+- AI Visuals in Power BI  
 
-🚻 Gender
+---
 
-⏳ Years at Company / Tenure
+## 📂 Project File
+- `HR Analytics Dashboard.pbix` – Complete Power BI dashboard  
 
-Each factor is broken down visually to highlight where attrition is highest and why.
+---
 
-📌 KPIs Tracked
+## 🚀 How to Use
+1. Download the `.pbix` file  
+2. Open it in Power BI Desktop  
+3. Use filters and visuals to explore insights  
+4. Apply findings for HR decision-making  
 
-Total Employees
+---
 
-Attrition Count
+## 📈 Use Cases
+- HR Attrition Analysis  
+- Workforce Planning  
+- Employee Retention Strategy  
+- Management Reporting  
+- BI Portfolio Project  
 
-Attrition Rate (%)
+---
 
-Active Employees
-
-Average Age
-
-Average Salary
-
-Simple numbers. Heavy meaning.
-
-🤖 Advanced Features
-
-Interactive filters & slicers for deep-dive analysis
-
-AI-powered visuals to uncover hidden patterns
-
-Clean, professional layout optimized for storytelling
-
-Drill-down capabilities for granular insights
-
-No noisy charts. Only visuals that speak.
-
-🛠️ Tools & Technologies
-
-Power BI
-
-DAX (for calculated measures & KPIs)
-
-Data Cleaning & Transformation
-
-AI Visuals in Power BI
-
-Classic BI principles. Modern execution.
-
-📂 Project File
-
-HR Analytics Dashboard.pbix – Complete Power BI dashboard file
-
-🚀 How to Use
-
-Download the .pbix file
-
-Open it in Power BI Desktop
-
-Interact with filters and visuals to explore insights
-
-Use findings to support HR decision-making
-
-📈 Use Cases
-
-HR Attrition Analysis
-
-Workforce Planning
-
-Employee Retention Strategy
-
-Management Presentations
-
-BI Portfolio Project
-
-✨ Why This Project Matters
-
-Attrition isn’t random — it’s patterned.
-This dashboard helps organizations listen to their data before employees walk out silently.
+## ✨ Why This Project Matters
+Employee attrition is not random—it follows patterns.  
+This dashboard helps organizations identify those patterns early and act before valuable talent walks away.
